@@ -3,11 +3,6 @@ type Skill = {
   icon: string,
   style?: object
 };
-type Testimonial = {
-  quote: string,
-  name: string,
-  job: string
-};
 
 export const skills: Skill[] = [
   {
@@ -46,26 +41,5 @@ export const skills: Skill[] = [
   {
     title: "SEO",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg",
-  },
-];
-
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "Sebastian lideró campañas BTL que superaron nuestras expectativas de engagement. Su capacidad para coordinar equipos y proveedores es excepcional.",
-    name: "Moving Pack",
-    job: "Agencia de Marketing",
-  },
-  {
-    quote:
-      "Su gestión de comunidades para nuestras marcas Bosch y MAPFRE fue impecable. Reportería clara, métricas optimizadas y contenido de calidad.",
-    name: "Havas Group",
-    job: "Agencia de Publicidad",
-  },
-  {
-    quote:
-      "Desde la estrategia digital hasta las activaciones presenciales, Sebastian aporta una visión 360° que pocas personas tienen en el mercado.",
-    name: "Ebombo",
-    job: "Startup de Eventos",
   },
 ];

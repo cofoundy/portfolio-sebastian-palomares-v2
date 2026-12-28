@@ -31,10 +31,6 @@ export const routes: Route[] = [
     title: "Campañas",
     path: "/projects",
   },
-  {
-    title: "Diseños",
-    path: "/designs",
-  },
 ];
 
 export const footer: Footer = {
@@ -50,11 +46,6 @@ export const footer: Footer = {
         {
           name: "Campañas",
           link: "/projects",
-          leavesWebsite: false,
-        },
-        {
-          name: "Diseños",
-          link: "/designs",
           leavesWebsite: false,
         },
       ],
