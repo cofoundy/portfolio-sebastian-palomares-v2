@@ -1,4 +1,5 @@
-const basePath = '';
+// Vive en cofoundy.github.io/portfolio-sebastian-palomares-v2/. Cuando su dominio funcione: ''
+const basePath = '/portfolio-sebastian-palomares-v2';
 
 module.exports = {
     output: 'export',

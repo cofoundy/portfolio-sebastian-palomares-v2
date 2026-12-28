@@ -13,18 +13,13 @@ function ProjectCard({ project }) {
       <a
         href={project.link || project.github}
         target="_blank"
-        className={`w-full relative rounded-xl border-fun-gray border p-2 transition-all duration-300 hover:-translate-y-2 hover:border-fun-pink will-change-projectCard group overflow-hidden`}
+        className={`w-full relative rounded-xl border-fun-gray border p-2 transition hover:-translate-y-2 hover:opacity-75 hover:border-fun-pink will-change-projectCard`}
       >
         <img
-          className="w-full rounded-md transition-transform duration-300 group-hover:scale-105"
+          className="w-full rounded-md"
           src={project.img.startsWith('http') ? project.img : `${bp}${project.img}`}
           alt={project.title}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-fun-pink-darkest via-fun-pink-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-xl flex items-end p-4 m-2">
-          <div className="text-white">
-            <p className="text-xs font-semibold text-fun-pink-light uppercase tracking-wider">Ver Proyecto</p>
-          </div>
-        </div>
       </a>
       <div className="w-full mt-5">
         <div className="flex projects-center justify-between">
